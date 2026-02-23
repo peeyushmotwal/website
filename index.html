@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peeyush Motwal</title>
+    <meta name="description"
+        content="Portfolio of Peeyush Motwal — M.Tech MINDS student at IIT Delhi. ML Engineer, AI Researcher, and Data Scientist specializing in PyTorch, TensorFlow and deep learning." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ═══ NAVBAR ═══ -->
+    <header id="navbar">
+        <nav class="navbar">
+            <a href="#hero" class="nav-logo">PM<span class="logo-dot">.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="peeyush-motwal-resume.pdf" class="btn-resume" target="_blank" rel="noopener">Resume ↗</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ═══ HERO ═══ -->
+    <section id="hero">
+        <canvas id="neural-canvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-greeting">Hi, I'm</p>
+                <h1 class="hero-name">Peeyush Motwal</h1>
+                <h2 class="hero-role">
+                    <span id="typingText" class="typing-text"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-desc">
+                    M.Tech in <span class="hl">Machine Intelligence &amp; Data Science</span> at <span class="hl">IIT
+                        Delhi</span>.
+                    Building intelligent systems at the intersection of ML, mathematics, and real-world impact.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-outline">Get In Touch</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="99.943" data-decimals="3">0</span>
+                        <span class="stat-label">GATE Percentile</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="11" data-decimals="0">0</span>
+                        <span class="stat-label">Dept. Rank · IIT Delhi</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-target="10" data-decimals="0">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="fullbody-wrap">
+                    <div class="thought-bubble">
+                        <span class="thought-text">✍️ Blogs coming soon</span>
+                        <div class="thought-dot thought-dot--lg"></div>
+                        <div class="thought-dot thought-dot--md"></div>
+                        <div class="thought-dot thought-dot--sm"></div>
+                    </div>
+                    <div class="fullbody-glow"></div>
+                    <img src="images/animated-image.png" alt="Peeyush Motwal" class="fullbody-img" />
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- ═══ ABOUT ═══ -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p>I'm a graduate student at <strong>IIT Delhi</strong>, pursuing an M.Tech in Machine Intelligence
+                        and Data Science (MINDS). My passion is building things at the intersection of <span
+                            class="accent">machine learning, mathematical reasoning,</span> and impactful problem
+                        solving.</p>
+                    <p>Beyond the lab, I co-founded the Travel &amp; Hiking Club at NSUT (100+ students), led major
+                        cultural events, and am an avid reader — from <em>Laws of Human Nature</em> to <em>Psychology of
+                            Money</em>. I'm also a proud member of the <span class="accent">1% Club</span> by Sharan
+                        Hegde.</p>
+                </div>
+                <div class="about-cards reveal">
+                    <div class="info-card"><span class="card-icon">🎓</span>
+                        <h3>IIT Delhi</h3>
+                        <p>M.Tech MINDS<br>CGPA 7.74 · Dept. Rank 11</p>
+                    </div>
+                    <div class="info-card"><span class="card-icon">🏆</span>
+                        <h3>GATE CS 2025</h3>
+                        <p>99.943 Percentile<br>170,825 candidates</p>
+                    </div>
+                    <div class="info-card"><span class="card-icon">📚</span>
+                        <h3>Courses</h3>
+                        <p>AI · ML · Deep Learning<br>NLP · Data Mining · DSA</p>
+                    </div>
+                    <div class="info-card"><span class="card-icon">🌍</span>
+                        <h3>Beyond Tech</h3>
+                        <p>Hiker · Reader · 1% Club<br>Event Head · Co-Founder</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ SKILLS ═══ -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-wrapper">
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-label">Languages</h3>
+                    <div class="skill-icons">
+                        <div class="skill-chip"><img src="icons/python.svg" alt="Python"><span>Python</span></div>
+                        <div class="skill-chip"><img src="icons/cplusplus.svg" alt="C++"><span>C++</span></div>
+                        <div class="skill-chip"><img src="icons/c.svg" alt="C"><span>C</span></div>
+                        <div class="skill-chip"><img src="icons/mysql.svg" alt="SQL"><span>SQL</span></div>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-label">ML / AI Frameworks</h3>
+                    <div class="skill-icons">
+                        <div class="skill-chip"><img src="icons/pytorch.svg" alt="PyTorch"><span>PyTorch</span></div>
+                        <div class="skill-chip"><img src="icons/tensorflow.svg" alt="TensorFlow"><span>TensorFlow</span>
+                        </div>
+                        <div class="skill-chip"><img src="icons/scikitlearn.svg" alt="Scikit-learn"><span>Sklearn</span>
+                        </div>
+                        <div class="skill-chip"><img src="icons/numpy.svg" alt="NumPy"><span>NumPy</span></div>
+                        <div class="skill-chip"><img src="icons/pandas.svg" alt="Pandas"><span>Pandas</span></div>
+                        <div class="skill-chip"><img src="icons/huggingface.svg"
+                                alt="HuggingFace"><span>HuggingFace</span></div>
+                    </div>
+                </div>
+
+                <div class="skill-group reveal">
+                    <h3 class="skill-group-label">Tools &amp; Environment</h3>
+                    <div class="skill-icons">
+                        <div class="skill-chip"><img src="icons/git.svg" alt="Git"><span>Git</span></div>
+                        <div class="skill-chip"><img src="icons/jupyter.svg" alt="Jupyter"><span>Jupyter</span></div>
+                        <div class="skill-chip"><img src="icons/latex.svg" alt="LaTeX"><span>LaTeX</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ═══ PROJECTS ═══ -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Projects</h2>
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="ai">AI</button>
+                <button class="filter-btn" data-filter="ml">ML</button>
+                <button class="filter-btn" data-filter="dsa">DSA</button>
+                <button class="filter-btn" data-filter="dm">DM</button>
+            </div>
+            <div class="project-grid" id="projectGrid">
+
+                <!-- AI 1 -->
+                <article class="proj-card reveal" data-category="ai" data-modal="0">
+                    <div class="proj-img-wrap">
+                        <img src="images/minsat-image-a3.png" alt="Metro Map Planning" class="proj-img">
+                        <span class="proj-badge badge-ai">AI</span>
+                        <div class="proj-title-overlay">Metro Map Planning</div>
+                    </div>
+                </article>
+
+                <!-- AI 2 -->
+                <article class="proj-card reveal" data-category="ai" data-modal="1">
+                    <div class="proj-img-wrap">
+                        <img src="images/weather-forecast-a4.png" alt="Bayesian Weather Forecasting" class="proj-img">
+                        <span class="proj-badge badge-ai">AI</span>
+                        <div class="proj-title-overlay">Bayesian Weather Forecasting</div>
+                    </div>
+                </article>
+
+                <!-- AI 3 -->
+                <article class="proj-card reveal" data-category="ai" data-modal="2">
+                    <div class="proj-img-wrap">
+                        <img src="images/helecopter-image-a1.png" alt="Disaster Relief Helicopter Routing"
+                            class="proj-img">
+                        <span class="proj-badge badge-ai">AI</span>
+                        <div class="proj-title-overlay">Disaster Relief Helicopter Routing</div>
+                    </div>
+                </article>
+
+                <!-- AI 4 -->
+                <article class="proj-card reveal" data-category="ai" data-modal="3">
+                    <div class="proj-img-wrap">
+                        <img src="images/game-board.png" alt="Rivers and Stones: AI Game Agent" class="proj-img">
+                        <span class="proj-badge badge-ai">AI</span>
+                        <div class="proj-title-overlay">Rivers &amp; Stones: AI Game Agent</div>
+                    </div>
+                </article>
+
+                <!-- ML 1 -->
+                <article class="proj-card reveal" data-category="ml" data-modal="4">
+                    <div class="proj-img-wrap">
+                        <img src="images/basic-ml-models.png" alt="Machine Learning Foundation Models" class="proj-img">
+                        <span class="proj-badge badge-ml">ML</span>
+                        <div class="proj-title-overlay">ML Foundation Models</div>
+                    </div>
+                </article>
+
+                <!-- ML 2 -->
+                <article class="proj-card reveal" data-category="ml" data-modal="5">
+                    <div class="proj-img-wrap">
+                        <img src="images/wine-quality.png" alt="Wine Quality Analysis" class="proj-img">
+                        <span class="proj-badge badge-ml">ML</span>
+                        <div class="proj-title-overlay">Wine Quality Analysis &amp; Prediction</div>
+                    </div>
+                </article>
+
+                <!-- DSA 1 -->
+                <article class="proj-card reveal" data-category="dsa" data-modal="6">
+                    <div class="proj-img-wrap">
+                        <img src="images/cricket-tournament.png" alt="Cricket Tournament Scheduler" class="proj-img">
+                        <span class="proj-badge badge-dsa">DSA</span>
+                        <div class="proj-title-overlay">Cricket Tournament Scheduler</div>
+                    </div>
+                </article>
+
+                <!-- DSA 2 -->
+                <article class="proj-card reveal" data-category="dsa" data-modal="7">
+                    <div class="proj-img-wrap">
+                        <img src="images/mst.png" alt="MST Analyzer" class="proj-img">
+                        <span class="proj-badge badge-dsa">DSA</span>
+                        <div class="proj-title-overlay">Minimum Spanning Tree Analyzer</div>
+                    </div>
+                </article>
+
+                <!-- DSA 3 -->
+                <article class="proj-card reveal" data-category="dsa" data-modal="8">
+                    <div class="proj-img-wrap">
+                        <img src="images/maxflow.png" alt="Max Flow Network Optimization" class="proj-img">
+                        <span class="proj-badge badge-dsa">DSA</span>
+                        <div class="proj-title-overlay">Maximum Flow Network Optimization</div>
+                    </div>
+                </article>
+
+                <!-- DM 1 -->
+                <article class="proj-card reveal" data-category="dm" data-modal="9">
+                    <div class="proj-img-wrap">
+                        <img src="images/graph-mining-benchmarking.png" alt="Graph Mining Benchmarking"
+                            class="proj-img">
+                        <span class="proj-badge badge-dm">DM</span>
+                        <div class="proj-title-overlay">Frequent Subgraph Mining Comparison</div>
+                    </div>
+                </article>
+
+            </div><!-- /project-grid -->
+        </div>
+    </section>
+
+    <!-- ═══ PROJECT MODAL ═══ -->
+    <div id="projModal" class="proj-modal" role="dialog" aria-modal="true" aria-label="Project details">
+        <div class="proj-modal-inner">
+            <button class="proj-modal-close" id="projModalClose" aria-label="Close">&times;</button>
+            <span class="proj-modal-badge" id="projModalBadge"></span>
+            <h2 class="proj-modal-title" id="projModalTitle"></h2>
+            <div class="proj-modal-body" id="projModalBody"></div>
+        </div>
+    </div>
+    <div class="proj-modal-backdrop" id="projModalBackdrop"></div>
+
+
+
+    <!-- ═══ TERMINAL SHOWCASE ═══ -->
+    <section id="terminal-showcase" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Under the Hood</h2>
+            <p class="section-sub reveal">Real outputs. Real logic. A peek at algorithmic work.</p>
+            <div class="terminal-window reveal">
+                <div class="terminal-bar">
+                    <span class="dot dot-r"></span>
+                    <span class="dot dot-y"></span>
+                    <span class="dot dot-g"></span>
+                    <span class="terminal-label">game_ai.py — Rivers &amp; Stones Agent</span>
+                </div>
+                <div class="terminal-body">
+                    <div class="t-line"><span class="t-prompt">peeyush@iitd</span><span class="t-sep">:</span><span
+                            class="t-path">~/projects/rivers-stones</span><span class="t-sym">$</span> <span
+                            class="t-cmd">python game_ai.py --mode tournament --time-limit 60</span></div>
+                    <div id="termOutput" class="t-output"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ EXPERIENCE ═══ -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Experience</h2>
+            <div class="timeline">
+
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <span class="tl-date">Jun 2023 – Jul 2023</span>
+                        <h3 class="tl-role">Internship Trainee</h3>
+                        <h4 class="tl-org">BSNL</h4>
+                        <ul class="tl-list">
+                            <li>6-week training covering Telecommunication Networks and Cyber Security.</li>
+                            <li>Demonstrated adaptability by quickly grasping new concepts and adjusting to project
+                                priorities.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <span class="tl-date">Jul 2022 – Dec 2022</span>
+                        <h3 class="tl-role">Business Development Intern</h3>
+                        <h4 class="tl-org">Placewit</h4>
+                        <ul class="tl-list">
+                            <li>Collaborated in requirement gathering and team decision-making during brainstorming
+                                sessions.</li>
+                            <li>Proactively reached out to diverse audiences, promoting courses through targeted
+                                outreach.</li>
+                            <li>Drove successful sales outcomes through effective course promotion strategies.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <span class="tl-date">2022 – 2024</span>
+                        <h3 class="tl-role">Co-Founder</h3>
+                        <h4 class="tl-org">Travel and Hiking Club, NSUT</h4>
+                        <ul class="tl-list">
+                            <li>Oversaw diverse student trips for 100+ students, fostering teamwork and well-being.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="tl-item reveal">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <span class="tl-date">2022</span>
+                        <h3 class="tl-role">Event Head — Squid Games</h3>
+                        <h4 class="tl-org">Independent Moksha Events, NSUT</h4>
+                        <ul class="tl-list">
+                            <li>Managed an 8-hour event with a focus on fairness, efficiency, and participant
+                                satisfaction.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ ACHIEVEMENTS ═══ -->
+    <section id="achievements" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Achievements</h2>
+            <div class="achiev-grid">
+                <div class="achiev-card reveal">
+                    <div class="achiev-icon">🎯</div>
+                    <h3>GATE CS 2025</h3>
+                    <p class="achiev-stat">99.943<span>%ile</span></p>
+                    <p class="achiev-sub">Among 170,825 candidates</p>
+                </div>
+                <div class="achiev-card reveal">
+                    <div class="achiev-icon">🛒</div>
+                    <h3>Amazon ML Hackathon</h3>
+                    <p class="achiev-stat">122<span> rank</span></p>
+                    <p class="achiev-sub">Among 82,787 teams · 2025</p>
+                </div>
+                <div class="achiev-card reveal">
+                    <div class="achiev-icon">📐</div>
+                    <h3>JEE Mains 2020</h3>
+                    <p class="achiev-stat">Top 5<span>%</span></p>
+                    <p class="achiev-sub">Among 1,023,000 candidates</p>
+                </div>
+                <div class="achiev-card reveal">
+                    <div class="achiev-icon">💼</div>
+                    <h3>BrainWars — Bain &amp; Co.</h3>
+                    <p class="achiev-stat">Top 3<span> teams</span></p>
+                    <p class="achiev-sub">Case Competition at NSUT</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ EDUCATION ═══ -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title reveal">Education</h2>
+            <div class="edu-list">
+                <div class="edu-item reveal">
+                    <div class="edu-year">2025 – Present</div>
+                    <div class="edu-card">
+                        <h3>M.Tech — Machine Intelligence &amp; Data Science</h3>
+                        <h4>Indian Institute of Technology Delhi</h4>
+                        <p>CGPA: 7.74 / 10 &nbsp;·&nbsp; Dept. Rank: 11</p>
+                    </div>
+                </div>
+                <div class="edu-item reveal">
+                    <div class="edu-year">2020 – 2024</div>
+                    <div class="edu-card">
+                        <h3>B.Tech — Mathematics and Computing</h3>
+                        <h4>NSUT, Delhi</h4>
+                        <p>CGPA: 7.53 / 10</p>
+                    </div>
+                </div>
+                <div class="edu-item reveal">
+                    <div class="edu-year">2018</div>
+                    <div class="edu-card">
+                        <h3>CBSE Class XII</h3>
+                        <h4>K.L. International School, Meerut</h4>
+                        <p>91.0%</p>
+                    </div>
+                </div>
+                <div class="edu-item reveal">
+                    <div class="edu-year">2016</div>
+                    <div class="edu-card">
+                        <h3>CBSE Class X</h3>
+                        <h4>MIET Public School, Meerut</h4>
+                        <p>90.0%</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ CONTACT ═══ -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <p class="section-sub reveal">Open to research collaborations, internships, and interesting AI/ML projects.
+            </p>
+            <div class="contact-grid reveal">
+                <a href="mailto:pmotwal@gmail.com" class="contact-card">
+                    <img src="icons/gmail.svg" alt="Gmail" class="icon-color"><span>Email</span>
+                </a>
+                <a href="https://www.linkedin.com/in/peeyush-motwal-228751215/" target="_blank" rel="noopener"
+                    class="contact-card">
+                    <img src="icons/linkedin.svg" alt="LinkedIn" class="icon-color"><span>LinkedIn</span>
+                </a>
+                <a href="https://github.com/Peeyush100" target="_blank" rel="noopener" class="contact-card">
+                    <img src="icons/github.svg" alt="GitHub" class="icon-invert"><span>GitHub</span>
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="contact-card">
+                    <img src="icons/instagram.svg" alt="Instagram" class="icon-color"><span>Instagram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══ FOOTER ═══ -->
+    <footer>
+        <div class="container footer-inner">
+            <p>Designed &amp; Built by <span class="accent">Peeyush Motwal</span></p>
+            <p class="footer-sub">M.Tech MINDS · IIT Delhi · 2025</p>
+        </div>
+    </footer>
+
+    <!-- ═══ TRAIN SCROLL INDICATOR ═══ -->
+    <div id="train-track" aria-hidden="true">
+        <div class="track-rail track-rail--left"></div>
+        <div class="track-rail track-rail--right"></div>
+        <div class="track-sleepers" id="trackSleepers"></div>
+        <div class="track-progress" id="trackProgress"></div>
+        <div class="train-car" id="trainCar">
+            <div class="train-body">
+                <div class="train-window"></div>
+                <div class="train-window"></div>
+            </div>
+            <div class="train-front"></div>
+            <div class="train-wheels">
+                <div class="train-wheel"></div>
+                <div class="train-wheel"></div>
+            </div>
+            <div class="train-smoke" id="trainSmoke">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
