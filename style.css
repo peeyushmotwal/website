@@ -23,9 +23,42 @@
     --grad-purple: linear-gradient(135deg, #c084fc, #f472b6);
     --grad-teal: linear-gradient(135deg, #2dd4bf, #38bdf8);
 
+    /* Metro line colors — Delhi Metro's actual line palette, used to color-code
+       project categories (AI=Yellow Line, ML=Blue Line, DSA=Red Line, DM=Magenta Line) */
+    --line-yellow: #fbc02d;
+    --line-blue: #38bdf8;
+    --line-red: #ef4444;
+    --line-magenta: #d946ef;
+
+    /* Fixed dark text used on top of bright/solid accent fills — stays constant in both themes */
+    --on-accent: #0f172a;
+
     --font: 'Inter', sans-serif;
     --mono: 'JetBrains Mono', monospace;
     --ease: 0.3s ease;
+}
+
+/* ── Light mode — "Metro Blueprint" — same identity, daylight palette ── */
+[data-theme="light"] {
+    --bg: #f4f6fb;
+    --surface: #ffffff;
+    --surface-h: #eef1f7;
+    --border: rgba(15, 23, 42, 0.1);
+    --text: #0f172a;
+    --text-2: #475569;
+    --text-3: #94a3b8;
+
+    --blue: #0284c7;
+    --purple: #9333ea;
+    --teal: #0d9488;
+    --green: #16a34a;
+    --pink: #db2777;
+
+    /* Badge text only — kept legible against the pale tinted chip backgrounds */
+    --line-yellow: #a16207;
+    --line-blue: #0284c7;
+    --line-red: #dc2626;
+    --line-magenta: #a21caf;
 }
 
 /* ── Reset ── */
@@ -84,9 +117,15 @@ button {
     background: linear-gradient(180deg, #0f172a 0%, #111827 50%, #0f172a 100%);
 }
 
+[data-theme="light"] .section-alt {
+    background: linear-gradient(180deg, #f4f6fb 0%, #eef1f7 50%, #f4f6fb 100%);
+}
+
 .section-title {
-    font-size: clamp(1.6rem, 4vw, 2.2rem);
-    font-weight: 800;
+    font-family: var(--mono);
+    font-size: clamp(1.5rem, 3.6vw, 2.1rem);
+    font-weight: 700;
+    letter-spacing: -0.5px;
     margin-bottom: 2.5rem;
     display: inline-block;
     position: relative;
@@ -142,6 +181,10 @@ button {
     border-bottom: 1px solid var(--border);
 }
 
+[data-theme="light"] #navbar {
+    background: rgba(255, 255, 255, 0.82);
+}
+
 .navbar {
     display: flex;
     align-items: center;
@@ -152,8 +195,9 @@ button {
 }
 
 .nav-logo {
+    font-family: var(--mono);
     font-size: 1.35rem;
-    font-weight: 800;
+    font-weight: 700;
     letter-spacing: -1px;
     color: var(--text);
 }
@@ -210,7 +254,43 @@ button {
 
 .btn-resume:hover {
     background: var(--blue);
-    color: var(--bg);
+    color: var(--on-accent);
+}
+
+.theme-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text-2);
+    transition: border-color var(--ease), color var(--ease), transform var(--ease);
+}
+
+.theme-toggle:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+    transform: translateY(-2px) rotate(15deg);
+}
+
+.theme-icon {
+    width: 17px;
+    height: 17px;
+}
+
+.theme-icon-moon {
+    display: none;
+}
+
+[data-theme="light"] .theme-icon-sun {
+    display: none;
+}
+
+[data-theme="light"] .theme-icon-moon {
+    display: block;
 }
 
 .nav-toggle {
@@ -296,6 +376,12 @@ button {
     margin-bottom: 0.6rem;
 }
 
+[data-theme="light"] .hero-name {
+    background: linear-gradient(120deg, #0f172a 0%, #0284c7 55%, #9333ea 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
 .hero-role {
     font-size: clamp(1rem, 2.2vw, 1.35rem);
     font-weight: 400;
@@ -340,7 +426,7 @@ button {
     border-radius: 8px;
     border: none;
     background: var(--grad-blue);
-    color: var(--bg);
+    color: var(--on-accent);
     font-size: 0.9rem;
     font-weight: 700;
     font-family: var(--font);
@@ -718,9 +804,33 @@ button {
 .filter-btn:hover,
 .filter-btn.active {
     background: var(--blue);
-    color: var(--bg);
+    color: var(--on-accent);
     border-color: var(--blue);
     font-weight: 700;
+}
+
+/* Active filter takes on its metro line color — same mapping as the project badges.
+   Fixed vivid hex (not the themed --line-* vars) so these solid swatches keep working
+   with --on-accent's dark text in both themes. */
+.filter-btn[data-filter="ai"]:hover,
+.filter-btn[data-filter="ai"].active {
+    background: #fbc02d;
+    border-color: #fbc02d;
+    color: var(--on-accent);
+}
+
+.filter-btn[data-filter="dsa"]:hover,
+.filter-btn[data-filter="dsa"].active {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: var(--on-accent);
+}
+
+.filter-btn[data-filter="dm"]:hover,
+.filter-btn[data-filter="dm"].active {
+    background: #d946ef;
+    border-color: #d946ef;
+    color: var(--on-accent);
 }
 
 .project-grid {
@@ -830,6 +940,10 @@ button {
     width: 18px;
     height: 18px;
     filter: invert(1);
+}
+
+[data-theme="light"] .icon-invert {
+    filter: invert(0);
 }
 
 .icon-color {
@@ -985,6 +1099,30 @@ button {
     margin-top: 0.6rem;
     font-size: 0.8rem;
     line-height: 1.7;
+}
+
+/* The terminal keeps its dark background in both themes for authenticity —
+   pin its text to the original dark-mode values so it stays legible. */
+[data-theme="light"] .terminal-label,
+[data-theme="light"] .t-sep {
+    color: #64748b;
+}
+
+[data-theme="light"] .t-sym {
+    color: #94a3b8;
+}
+
+[data-theme="light"] .t-prompt,
+[data-theme="light"] .t-output {
+    color: #4ade80;
+}
+
+[data-theme="light"] .t-path {
+    color: #38bdf8;
+}
+
+[data-theme="light"] .t-cmd {
+    color: #f8fafc;
 }
 
 /* ══ TIMELINE ══ */
@@ -1258,6 +1396,10 @@ footer p {
 
 /* ══ RESPONSIVE ══ */
 @media (max-width: 768px) {
+    [data-theme="light"] .nav-links {
+        background: rgba(255, 255, 255, 0.97);
+    }
+
     .nav-links {
         display: none;
         flex-direction: column;
@@ -1424,27 +1566,27 @@ footer p {
 }
 
 .badge-ai {
-    background: rgba(192, 132, 252, 0.22);
-    color: #c084fc;
-    border: 1px solid rgba(192, 132, 252, 0.4);
+    background: rgba(251, 192, 45, 0.22);
+    color: var(--line-yellow);
+    border: 1px solid rgba(251, 192, 45, 0.4);
 }
 
 .badge-ml {
     background: rgba(56, 189, 248, 0.2);
-    color: #38bdf8;
+    color: var(--line-blue);
     border: 1px solid rgba(56, 189, 248, 0.4);
 }
 
 .badge-dsa {
-    background: rgba(45, 212, 191, 0.2);
-    color: #2dd4bf;
-    border: 1px solid rgba(45, 212, 191, 0.4);
+    background: rgba(239, 68, 68, 0.2);
+    color: var(--line-red);
+    border: 1px solid rgba(239, 68, 68, 0.4);
 }
 
 .badge-dm {
-    background: rgba(244, 114, 182, 0.2);
-    color: #f472b6;
-    border: 1px solid rgba(244, 114, 182, 0.4);
+    background: rgba(217, 70, 239, 0.2);
+    color: var(--line-magenta);
+    border: 1px solid rgba(217, 70, 239, 0.4);
 }
 
 /* Title overlay — bottom of card image */
@@ -1487,7 +1629,7 @@ footer p {
     transform: translate(-50%, -50%) scale(0.5);
     width: min(680px, 92vw);
     max-height: 82vh;
-    background: #111827;
+    background: var(--surface);
     border: 1px solid rgba(56, 189, 248, 0.2);
     border-radius: 18px;
     z-index: 1200;

@@ -16,8 +16,12 @@
 
     const NODE_COUNT = 70;
     const MAX_DIST = 160;
-    const NODE_COLOR = '56, 189, 248';
-    const LINK_COLOR = '56, 189, 248';
+    const DARK_COLOR = '56, 189, 248';
+    const LIGHT_COLOR = '2, 132, 199';
+
+    function particleColor() {
+        return document.documentElement.getAttribute('data-theme') === 'light' ? LIGHT_COLOR : DARK_COLOR;
+    }
 
     function resize() {
         W = canvas.width = window.innerWidth;
@@ -39,6 +43,7 @@
 
     function draw() {
         ctx.clearRect(0, 0, W, H);
+        const color = particleColor();
         // Update positions
         for (const n of nodes) {
             n.x += n.vx;
@@ -54,7 +59,7 @@
                 const d = Math.sqrt(dx * dx + dy * dy);
                 if (d < MAX_DIST) {
                     ctx.beginPath();
-                    ctx.strokeStyle = `rgba(${LINK_COLOR}, ${(1 - d / MAX_DIST) * 0.25})`;
+                    ctx.strokeStyle = `rgba(${color}, ${(1 - d / MAX_DIST) * 0.25})`;
                     ctx.lineWidth = 0.8;
                     ctx.moveTo(nodes[i].x, nodes[i].y);
                     ctx.lineTo(nodes[j].x, nodes[j].y);
@@ -66,7 +71,7 @@
         for (const n of nodes) {
             ctx.beginPath();
             ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
-            ctx.fillStyle = `rgba(${NODE_COLOR}, 0.6)`;
+            ctx.fillStyle = `rgba(${color}, 0.6)`;
             ctx.fill();
         }
         animId = requestAnimationFrame(draw);
@@ -579,4 +584,35 @@ const PROJECT_DATA = [
         startMoving();
         updateTrain();
     }, { passive: true });
+})();
+
+
+/* ───────────────────────────────
+   10. THEME TOGGLE — light / dark
+   ─────────────────────────────── */
+(function initThemeToggle() {
+    const STORAGE_KEY = 'pm-theme';
+    const root = document.documentElement;
+    const btn = document.getElementById('themeToggle');
+    if (!btn) return;
+
+    function apply(theme) {
+        if (theme === 'light') {
+            root.setAttribute('data-theme', 'light');
+            btn.setAttribute('aria-pressed', 'true');
+            btn.setAttribute('aria-label', 'Switch to dark theme');
+        } else {
+            root.removeAttribute('data-theme');
+            btn.setAttribute('aria-pressed', 'false');
+            btn.setAttribute('aria-label', 'Switch to light theme');
+        }
+    }
+
+    apply(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+
+    btn.addEventListener('click', () => {
+        const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        apply(next);
+        try { localStorage.setItem(STORAGE_KEY, next); } catch (e) { }
+    });
 })();

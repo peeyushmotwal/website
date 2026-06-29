@@ -7,12 +7,61 @@
     <title>Peeyush Motwal</title>
     <meta name="description"
         content="Portfolio of Peeyush Motwal — M.Tech MINDS student at IIT Delhi. ML Engineer, AI Researcher, and Data Scientist specializing in PyTorch, TensorFlow and deep learning." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate icon" href="favicon.ico" />
+    <link rel="canonical" href="https://peeyushmotwal.github.io/website/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="profile" />
+    <meta property="og:url" content="https://peeyushmotwal.github.io/website/" />
+    <meta property="og:title" content="Peeyush Motwal — ML Engineer & AI Researcher" />
+    <meta property="og:description"
+        content="Portfolio of Peeyush Motwal — M.Tech MINDS student at IIT Delhi. ML Engineer, AI Researcher, and Data Scientist specializing in PyTorch, TensorFlow and deep learning." />
+    <meta property="og:image" content="https://peeyushmotwal.github.io/website/images/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Peeyush Motwal — ML Engineer & AI Researcher" />
+    <meta name="twitter:description"
+        content="Portfolio of Peeyush Motwal — M.Tech MINDS student at IIT Delhi. ML Engineer, AI Researcher, and Data Scientist." />
+    <meta name="twitter:image" content="https://peeyushmotwal.github.io/website/images/og-card.png" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Peeyush Motwal",
+        "url": "https://peeyushmotwal.github.io/website/",
+        "image": "https://peeyushmotwal.github.io/website/images/og-card.png",
+        "jobTitle": "M.Tech Student — Machine Intelligence & Data Science",
+        "alumniOf": [
+            { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Delhi" },
+            { "@type": "CollegeOrUniversity", "name": "Netaji Subhas University of Technology" }
+        ],
+        "sameAs": [
+            "https://www.linkedin.com/in/peeyush-motwal-228751215/",
+            "https://github.com/Peeyush100"
+        ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('pm-theme') === 'light') {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                }
+            } catch (e) { }
+        })();
+    </script>
 </head>
 
 <body>
@@ -30,8 +79,24 @@
                 <li><a href="#projects" class="nav-link">Projects</a></li>
                 <li><a href="#experience" class="nav-link">Experience</a></li>
                 <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
                 <li><a href="peeyush-motwal-resume.pdf" class="btn-resume" target="_blank" rel="noopener">Resume ↗</a>
+                </li>
+                <li>
+                    <button class="theme-toggle" id="themeToggle" aria-label="Switch to light theme"
+                        aria-pressed="false" title="Toggle theme">
+                        <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <circle cx="12" cy="12" r="4" />
+                            <path
+                                d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" />
+                        </svg>
+                        <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" />
+                        </svg>
+                    </button>
                 </li>
             </ul>
         </nav>
@@ -82,7 +147,7 @@
                         <div class="thought-dot thought-dot--sm"></div>
                     </div>
                     <div class="fullbody-glow"></div>
-                    <img src="images/animated-image.png" alt="Peeyush Motwal" class="fullbody-img" />
+                    <img src="images/animated-image.webp" alt="Peeyush Motwal" class="fullbody-img" />
                 </div>
             </div>
         </div>
@@ -177,6 +242,8 @@
     <section id="projects" class="section">
         <div class="container">
             <h2 class="section-title reveal">Projects</h2>
+            <p class="section-sub reveal">Color-coded like a metro map — AI runs the Yellow Line, same as the ride
+                to IIT Delhi.</p>
             <div class="filter-bar reveal">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="ai">AI</button>
@@ -189,7 +256,7 @@
                 <!-- AI 1 -->
                 <article class="proj-card reveal" data-category="ai" data-modal="0">
                     <div class="proj-img-wrap">
-                        <img src="images/minsat-image-a3.png" alt="Metro Map Planning" class="proj-img">
+                        <img src="images/minsat-image-a3.webp" alt="Metro Map Planning" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ai">AI</span>
                         <div class="proj-title-overlay">Metro Map Planning</div>
                     </div>
@@ -198,7 +265,7 @@
                 <!-- AI 2 -->
                 <article class="proj-card reveal" data-category="ai" data-modal="1">
                     <div class="proj-img-wrap">
-                        <img src="images/weather-forecast-a4.png" alt="Bayesian Weather Forecasting" class="proj-img">
+                        <img src="images/weather-forecast-a4.webp" alt="Bayesian Weather Forecasting" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ai">AI</span>
                         <div class="proj-title-overlay">Bayesian Weather Forecasting</div>
                     </div>
@@ -207,8 +274,8 @@
                 <!-- AI 3 -->
                 <article class="proj-card reveal" data-category="ai" data-modal="2">
                     <div class="proj-img-wrap">
-                        <img src="images/helecopter-image-a1.png" alt="Disaster Relief Helicopter Routing"
-                            class="proj-img">
+                        <img src="images/helecopter-image-a1.webp" alt="Disaster Relief Helicopter Routing"
+                            width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ai">AI</span>
                         <div class="proj-title-overlay">Disaster Relief Helicopter Routing</div>
                     </div>
@@ -217,7 +284,7 @@
                 <!-- AI 4 -->
                 <article class="proj-card reveal" data-category="ai" data-modal="3">
                     <div class="proj-img-wrap">
-                        <img src="images/game-board.png" alt="Rivers and Stones: AI Game Agent" class="proj-img">
+                        <img src="images/game-board.webp" alt="Rivers and Stones: AI Game Agent" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ai">AI</span>
                         <div class="proj-title-overlay">Rivers &amp; Stones: AI Game Agent</div>
                     </div>
@@ -226,7 +293,7 @@
                 <!-- ML 1 -->
                 <article class="proj-card reveal" data-category="ml" data-modal="4">
                     <div class="proj-img-wrap">
-                        <img src="images/basic-ml-models.png" alt="Machine Learning Foundation Models" class="proj-img">
+                        <img src="images/basic-ml-models.webp" alt="Machine Learning Foundation Models" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ml">ML</span>
                         <div class="proj-title-overlay">ML Foundation Models</div>
                     </div>
@@ -235,7 +302,7 @@
                 <!-- ML 2 -->
                 <article class="proj-card reveal" data-category="ml" data-modal="5">
                     <div class="proj-img-wrap">
-                        <img src="images/wine-quality.png" alt="Wine Quality Analysis" class="proj-img">
+                        <img src="images/wine-quality.webp" alt="Wine Quality Analysis" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-ml">ML</span>
                         <div class="proj-title-overlay">Wine Quality Analysis &amp; Prediction</div>
                     </div>
@@ -244,7 +311,7 @@
                 <!-- DSA 1 -->
                 <article class="proj-card reveal" data-category="dsa" data-modal="6">
                     <div class="proj-img-wrap">
-                        <img src="images/cricket-tournament.png" alt="Cricket Tournament Scheduler" class="proj-img">
+                        <img src="images/cricket-tournament.webp" alt="Cricket Tournament Scheduler" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-dsa">DSA</span>
                         <div class="proj-title-overlay">Cricket Tournament Scheduler</div>
                     </div>
@@ -253,7 +320,7 @@
                 <!-- DSA 2 -->
                 <article class="proj-card reveal" data-category="dsa" data-modal="7">
                     <div class="proj-img-wrap">
-                        <img src="images/mst.png" alt="MST Analyzer" class="proj-img">
+                        <img src="images/mst.webp" alt="MST Analyzer" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-dsa">DSA</span>
                         <div class="proj-title-overlay">Minimum Spanning Tree Analyzer</div>
                     </div>
@@ -262,7 +329,7 @@
                 <!-- DSA 3 -->
                 <article class="proj-card reveal" data-category="dsa" data-modal="8">
                     <div class="proj-img-wrap">
-                        <img src="images/maxflow.png" alt="Max Flow Network Optimization" class="proj-img">
+                        <img src="images/maxflow.webp" alt="Max Flow Network Optimization" width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-dsa">DSA</span>
                         <div class="proj-title-overlay">Maximum Flow Network Optimization</div>
                     </div>
@@ -271,8 +338,8 @@
                 <!-- DM 1 -->
                 <article class="proj-card reveal" data-category="dm" data-modal="9">
                     <div class="proj-img-wrap">
-                        <img src="images/graph-mining-benchmarking.png" alt="Graph Mining Benchmarking"
-                            class="proj-img">
+                        <img src="images/graph-mining-benchmarking.webp" alt="Graph Mining Benchmarking"
+                            width="960" height="640" loading="lazy" decoding="async" class="proj-img">
                         <span class="proj-badge badge-dm">DM</span>
                         <div class="proj-title-overlay">Frequent Subgraph Mining Comparison</div>
                     </div>
